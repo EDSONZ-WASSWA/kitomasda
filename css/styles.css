@@ -288,3 +288,8 @@ footer hr { border-color: #004d00; width: 200px; margin: 20px auto; }
     justify-content: center;
   }
 }
+i{
+  font-style: normal;
+  font-size: 10px;
+  color: #ccc;
+}
